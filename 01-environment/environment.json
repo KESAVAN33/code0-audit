@@ -24,7 +24,7 @@
   "reasoning_effort": "UNKNOWN (not directly observable)",
   "code0_auth_status": "Requires Manual Confirmation (no profile identity returned by tools in this shell; see phase_00_report)",
   "repository": {
-    "path": "/home/ramji/Desktop/juice-shop",
+    "path": "/home/ramji/Desktop/frigg-testing/juice-shop",
     "exists": true,
     "is_git_repo": "true",
     "head": "5ffd89342491e382e21826b0cf51be55cdeabaeb",
