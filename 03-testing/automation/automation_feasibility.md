@@ -18,3 +18,24 @@ Bottom line: Phase 00 proves **observe-only automation** (MSS/Pillow
 screenshots + indexing + validation). All Code0 interaction remains
 manual (or xdotool-assisted with the user present) until a Phase 11
 spike proves otherwise. No tool was installed merely to list it.
+
+## Phase 11 addendum — Code0-evidenced feasibility (2026-12-16, verified)
+Source: Phase 11 Code0 run (`04-ai-evaluation/raw_responses/phase-11_automation-feasibility_response_2026-12-16.md`),
+tester-verified against installed manifest/readme this session.
+
+| Capability / tool | Verdict | Evidence summary |
+|---|---|---|
+| Playwright–Electron driving of Code0 webview | **Partial (unsupported)** | No documented driver/harness: manifest greps playwright/electron/cdp/selenium/webdriver = 0 hits; extension dir has no harness (dist/media/package.json/readme only). Would rely on unsupported VS Code Electron internals; signed-in session control unproven |
+| CDP / Selenium-WebDriver | **Not documented** | 0 hits in manifest + readme greps; no passage in help |
+| OS desktop automation (xdotool on this Linux host; PyAutoGUI/pywinauto class) | **Partial** | Manual paths documented (palette commands, chat-header controls), but per-edit human confirmations (readme:153 Normal mode; help modes) + interactive sign-ins block unattended runs. In this audit: used only to focus/capture with user present, never to submit prompts unattended |
+| Selenium (browser) | **Not Applicable to Code0 UI** | No standalone browser entry point documented; UI lives in VS Code workbench. Browser automation only relevant to external sign-in pages — out of scope for product testing here, never for Juice Shop |
+| Postman / REST | **Not Applicable** | No documented public Code0 API: no `bin` CLI entry (manifest `scripts` are build/test-only), no endpoint paths in help/manifest/readme (only `code0.backendUrl` markdownDescription sentence, tester-verified). Private endpoints deliberately not probed |
+| Session MCP tools (index/graph/history reads) | **Session-only, not public** | Evidenced working in this audit's Code0 sessions (Phases 01/04/07); not documented in help/manifest/readme as a stable public interface — do not build automation that assumes stability |
+| Manual execution | **Feasible (actual method)** | All 41 executed cases ran manually through the Code0 UI with scripted evidence capture (MSS/Pillow + SHA-256 index). Limitation: repeatability/scalability cost |
+
+Auth blockers (verified): Frigga session + OpenRouter key in system
+keychain (readme:19/:197); CodeZero sign-in flow steps NOT FOUND in
+help (UI-IMP-001); external agent CLIs carry their own sign-ins
+(readme:21-30/:262); per-change approvals by design. Conclusion stands:
+**no public automation API was found; manual testing with scripted
+evidence is the supported path for this assessment.**
