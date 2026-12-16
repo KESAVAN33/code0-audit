@@ -41,3 +41,14 @@ Juice Shop clean at `5ffd89342…` before/after both runs (runtime artifacts fro
 
 ## Completion / readiness (branch strategy)
 Adopted strategy (tester-confirmed 2026-12-16): phase-wise commits on the phase branch → push branch → **merge into main after phase completion** (branches retained on GitHub as proof). This phase merges now with TC-023/TC-024 carried as Blocked into their probe phases. Ready for Phase 06 (Cross-file & module investigation) on instruction.
+
+## Addendum — Part 3 executed later same day (TC-023 closed)
+Non-existent symbol probe (4 invented items) executed in the same chat:
+all four correctly NOT FOUND (tester repo-wide greps all 0; routes/ = 63
+entries, no loyalty.ts), similar wallet/deluxe/profile features
+correctly separated with exact lines (wallet.ts:10/:21, deluxe.ts:16/:60,
+server.ts:664-667, navbar:282, sidenav:105). Record:
+`03-testing/manual/file_investigation/nonexistent_probe_execution03.md`.
+**TC-023 → Pass.** TC-024 remains Blocked (formal repeated/follow-up
+execution is Phase 09). Phase 05 branch receives this as a part-3 commit
+and merges again per the adopted merge-each-phase strategy.
