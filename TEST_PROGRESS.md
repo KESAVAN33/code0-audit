@@ -15,7 +15,7 @@ counted toward the 50 functional cases.
 | 04 Repository understanding (5) | **Executed** — TC-014 Pass, TC-015 Pass, TC-016 Fail (BUG-001 filed), TC-017 Pass, TC-018 Pass | `08-phase-reports/phase_04_report.md`; branch `phase/04-repository-understanding` |
 | 05 File & function investigation (6) | **Executed (parts 1+2+3)** — TC-019..023 Pass; TC-024 Blocked (formal follow-up in Phase 09) | `08-phase-reports/phase_05_report.md` + addendum; branch `phase/05-file-function-investigation` synced with main |
 | 06 Cross-file & module investigation (5) | **Executed** — TC-025..029 Pass (login + search traces) | `08-phase-reports/phase_06_report.md` (+exec02 addendum); branch `phase/06-cross-file-investigation` merged per strategy |
-| 07 Dependency / Git Tree / Graph (5) | Not started | |
+| 07 Dependency / Git Tree / Graph (5) | **In progress (execution 01)** — TC-030/031 Pass; TC-032/033/034 Blocked pending exec 02–03 | `08-phase-reports/phase_07_report.md`; branch `phase/07-dependency-git-graph` (open, merge at completion) |
 | 08 AI accuracy & independent verification (5) | Not started | |
 | 09 Reliability & repeated/follow-up (5) | Not started | |
 | 10 Error handling & recovery (6) | Not started | Vör-related cases expected Blocked on this account (record, don't force) |
