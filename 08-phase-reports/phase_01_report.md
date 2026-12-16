@@ -68,3 +68,15 @@ carried to Phase 02). Setup-readiness for functional testing: **READY**
 with the twin-index and snapshot caveats above. Next phase (02
 Onboarding/authentication/configuration) starts only on instruction —
 its prompt must not actually sign out without tester confirmation.
+
+## Addendum — TC-003/TC-004 closed with manual UI evidence (2026-12-16, post-Phase-15)
+Tester opened CodeZero view → Settings (expanded: Views switches, OpenRouter,
+Profile section) and VS Code Settings filtered `@ext:frigga.code0` (11 settings).
+Officially captured via `capture_screenshot.py`:
+`06-evidence/screenshots/passed/TC-012_codezero_settings_profile_20261216_133235.png`
+(EV-20261216_133235-TC-012) and
+`06-evidence/screenshots/blocked/TC-004_vscode_settings_code0_11_20261216_123546.png`
+(EV-20261216_123546-TC-004). **TC-003 Pass** (signed-in state directly
+UI-observable via Profile section; identity values intentionally not
+transcribed into audit text) and **TC-004 Pass** (Settings/Profile view
+reachable). Cumulative: **Pass 47 · Fail 3 · Blocked 0 · Not Executed 0**.

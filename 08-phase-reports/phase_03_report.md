@@ -78,3 +78,13 @@ Tester then captured both views officially with
 (Graph/Functions reachable + opening effects now directly evidenced).
 UI-IMP-003 remains Open (palette-dependent/hideable tools). Cumulative
 workbook after close-out: Pass 42 · Fail 3 · Blocked 5.
+
+## Second addendum — TC-012 closed with Settings UI screenshot (2026-12-16)
+Settings expanded screenshot (`TC-012_codezero_settings_profile_20261216_133235.png`,
+EV-20261216_133235-TC-012) shows all switches labelled with descriptions and
+states: Graph view ON, Functions ON, Chat mascot ON ("companion above Send"),
+Show paid models OFF; plus OpenRouter actions (Sign in / Paste key) and the
+Profile section. **TC-012 → Pass** (labels, effects and observed states now
+directly evidenced; defaults/states no longer UNKNOWN). Cumulative after this
+close-out: **Pass 47 · Fail 3 · Blocked 0 · Not Executed 0**. UI-IMP-002/003
+remain Open as usability records.

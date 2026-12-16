@@ -14,18 +14,18 @@ phase 00–15, merged phase-wise; this pack is on `phase/15-final-submission` �
 | `Environment_Report.pdf` | Verified environment + repository baseline (generated from `01-environment/`) |
 | `Regression_Report.pdf` | Phase 13 regression record (REG-001…010) |
 | `Code0_Usage_Reflection.pdf` | 5 verified Code0 usage examples (generated from `04-ai-evaluation/usage_reflection.md`) |
-| `Test_Cases.xlsx` | Master workbook copy: 50 cases — **Pass 42 · Fail 3 · Blocked 5 · Not Executed 0** (hash-identical to `02-test-design/test_cases.xlsx`; import into Google Sheets if preferred) |
+| `Test_Cases.xlsx` | Master workbook copy: 50 cases — **Pass 47 · Fail 3 · Blocked 0 · Not Executed 0** (hash-identical to `02-test-design/test_cases.xlsx`; import into Google Sheets if preferred) |
 | `Scenario_Coverage.xlsx` | Coverage matrix copy: 19 requirements with executed counts reconciled to the workbook |
 | `Defect_Reports/` | BUG-001 (Confirmed, intermittent, Medium/P2) + UI-IMP-001…004 (Usability, Low/P2) — individual reports |
 | `Evidence/` | `evidence_index.csv` (SHA-256 registered), `EVIDENCE_POLICY.md`, latest `repository_verification_*.md` log, and the 2 genuine Phase 00 screenshots (hash-identical copies) |
 
 ## Headline results
-- **42 Pass** — installation/config, core understanding, file/function,
+- **47 Pass** — installation/config, core understanding, file/function,
   cross-file, dependency/Git/Graph, accuracy, reliability repeats,
   error handling/recovery all evidenced with raw responses + source verification.
 - **3 Fail** — TC-008 (sign-in flow undocumented → UI-IMP-001),
   TC-013 (no first-run guidance → UI-IMP-002), TC-016 (BUG-001 cypress miss).
-- **5 Blocked** — TC-003, TC-004, TC-006, TC-007, TC-012: manual
+- **0 Blocked** — all 50 assigned Pass/Fail (manual UI screenshots for TC-003/004/006/007/011/012 captured & registered 2026-12-16; see Evidence/)
   Code0-UI screenshot evidence pending (listed below). They are **not**
   marked Pass; underlying claims were verified by other evidence where noted. (TC-011 closed post-Phase-15 with Graph/Functions UI screenshots registered in `Evidence/`.)
 - **Defects:** 1 confirmed (BUG-001, intermittent 3-correct/1-incorrect

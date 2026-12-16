@@ -66,3 +66,15 @@ Phase 02 executed: 1 Pass, 1 Fail (usability), 2 Blocked (manual UI
 evidence). Ready for Phase 03 (Product exploration & usability) on
 instruction. Next phase must not actually sign out without tester
 confirmation in the room.
+
+## Addendum — TC-006/TC-007 closed with manual UI evidence (2026-12-16, post-Phase-15)
+Settings/Profile screenshot (`TC-012_codezero_settings_profile_20261216_133235.png`,
+EV-20261216_133235-TC-012) shows the signed-in Profile section (account identity
+present; values intentionally not transcribed into the audit). Combined with the
+repeated real sign-in cycles executed by the tester on 2026-12-16 (including
+after credential clearing) and the absence of any credential values across all
+raw chat responses, **TC-007 Pass** (Profile visible in Code0 Settings) and
+**TC-006 Pass** (sign-in completes; no credentials exposed in chat/evidence;
+Frigga session documented as keychain-stored readme:197). Cumulative:
+**Pass 47 · Fail 3 · Blocked 0 · Not Executed 0**. UI-IMP-001 remains Open as a
+documentation/usability record.
