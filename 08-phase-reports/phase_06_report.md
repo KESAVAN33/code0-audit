@@ -50,3 +50,16 @@ Juice Shop clean at `5ffd89342…` (verify_repository re-run this execution; ser
 
 ## Completion / readiness
 Execution 01 of Phase 06 complete (login trace). Phase branch `phase/06-cross-file-investigation` stays open for the search-flow execution, then merges to `main` per adopted strategy. Ready for the search prompt on instruction.
+
+## Addendum — Execution 02: product search/browse flow (same day, same chat)
+Prompt/response/record: `04-ai-evaluation/prompts/phase-06_product-search-flow_prompt.md`,
+`04-ai-evaluation/raw_responses/phase-06_product-search-flow_response_2026-12-16.md` (55s),
+`03-testing/manual/cross_file_analysis/search_flow_execution02.md`.
+Tester verified all 11 hops line-exact (navbar emit → navigate q →
+forkJoin search('')+getAll → GET /rest/products/search?q= → SQL LIKE
+:23 → shaping :64-71 → merge by ProductId → client filterTable from
+snapshot q → render/paginator), including the central proof that
+typed-query filtering is frontend-only (only two non-test
+`search('')` call sites exist: search-result:63, accounting:81) and
+the whitespace-q edge. TC-026/028/029 strengthened (remain Pass);
+no new defects. Phase 06 now complete — branch merges to `main`.
