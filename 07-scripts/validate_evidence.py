@@ -86,7 +86,7 @@ def main():
             if classification == "Confirmed Defect":
                 if not str(ws.cell(row=r, column=20).value or "").strip():
                     errors.append(f"{bug}: Confirmed Defect without Evidence IDs")
-                if not str(ws.cell(row=r, column=22).value or "").strip():
+                if not str(ws.cell(row=r, column=21).value or "").strip():
                     errors.append(f"{bug}: Confirmed Defect without Screenshot Paths")
         wb.close()
     except Exception as e:
