@@ -13,12 +13,12 @@
 | Severity | Medium (core repo-understanding answer materially incomplete/misleading for anyone relying on it to find the 30 E2E specs; no crash/data impact) |
 | Priority | P2 |
 | Reproducibility | Intermittent (missed in formal Phase 04 run; preliminary pre-framework Code0 report §13 found test/cypress/e2e correctly) |
-| Reproduction Attempts | 2 runs (1 correct preliminary, 1 incorrect formal) |
+| Reproduction Attempts | 4 runs (preliminary correct, Phase 04 incorrect, Phase 07 exec02 correct, Phase 12 final correct — 3 correct / 1 incorrect) |
 | Evidence IDs | EV-20261216-PH04RAW |
 | Screenshot Paths | Tester chat screenshots provided 2026-12-16 (files not yet stored — drop PNGs in ~/Desktop/k or capture via capture_screenshot.py with CodeZero in front); raw response file is the primary evidence |
 | Recording Path | — |
 | Defect Status | Open |
-| Retest Status | Not retested (planned Phase 09 repeated question + Phase 13) |
+| Retest Status | Retested: Phase 07 exec02 CORRECT + Phase 12 final CORRECT (fresh chat 11s: test/cypress/e2e 30 specs ls+git-tracked, cypress.config.ts:17, no top-level cypress/) — intermittent confirmed, remains Open pending vendor fix |
 | Regression Impact | TC-018 assessed separately (honest limitations); no other Phase 04 cases affected |
 
 ## Description
@@ -57,4 +57,4 @@ Tester (2026-12-16): `(root)/cypress` absent; `test/cypress/e2e/*.spec.ts` = **3
 - Screenshots pending manual file storage (above)
 
 ## Notes
-No fix is made by this audit. Retest: repeat the cypress-location question verbatim in Phase 09 (reliability) and again in Phase 13; update this report's Retest Status accordingly.
+No fix is made by this audit. Retest history: Phase 07 exec02 CORRECT, Phase 12 final CORRECT (see Retest Status). Defect remains Open (intermittent, 3/4 correct); formal Phase 13 close-out records that no vendor fix was available to retest against within this assessment.
