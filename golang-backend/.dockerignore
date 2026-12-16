@@ -1,0 +1,7 @@
+.env
+.env.local
+.git
+.github
+.vercel
+tmp
+*.log

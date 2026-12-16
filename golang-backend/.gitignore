@@ -1,0 +1,28 @@
+# Binaries
+backend
+server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Vercel & IDE
+.vercel
+.vscode
+.idea
+.DS_Store
+
+# Uploads & Temp
+uploads/
+tmp/
+logs/
+.env*
