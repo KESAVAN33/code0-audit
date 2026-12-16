@@ -17,7 +17,7 @@ counted toward the 50 functional cases.
 | 06 Cross-file & module investigation (5) | **Executed** — TC-025..029 Pass (login + search traces) | `08-phase-reports/phase_06_report.md` (+exec02 addendum); branch `phase/06-cross-file-investigation` merged per strategy |
 | 07 Dependency / Git Tree / Graph (5) | **Executed** — TC-030..034 all Pass (UI-IMP-004 filed) | `08-phase-reports/phase_07_report.md` (+exec02/03 addenda); branch `phase/07-dependency-git-graph` merged per strategy |
 | 08 AI accuracy & independent verification (5) | **Executed** — TC-035..039 all Pass (no defects) | `08-phase-reports/phase_08_report.md`; branch `phase/08-ai-accuracy-verification` merged |
-| 09 Reliability & repeated/follow-up (5) | Not started | |
+| 09 Reliability & repeated/follow-up (5) | **Executed** — TC-040..044 + TC-024 all Pass (zero drift) | `08-phase-reports/phase_09_report.md`; branch `phase/09-reliability-repeated` merged |
 | 10 Error handling & recovery (6) | Not started | Vör-related cases expected Blocked on this account (record, don't force) |
 | 11 Automation feasibility & execution | Not started | Existing cases only; Electron/webview automation unproven |
 | 12 Defect reproduction & classification | Not started | As discovered |
