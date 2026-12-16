@@ -34,3 +34,21 @@ cypress.config.ts:17) — intermittency confirmed; BUG-001 stays Open,
 tracker Retest Status updated. Record:
 `03-testing/manual/dependency_analysis/git_graph_execution02.md`.
 Execution 03 (stale-index, TC-034) pending — branch stays open.
+
+## Addendum — Execution 03 executed (2026-12-16, same chat, 1m 29s)
+Stale-index & index-scope probe. Tester re-verified every git-side count
+(1500 tracked; per-folder table exact incl. 2 quoted frontend paths →
+816; TS/JS/MJS/MTS 683; *.md 51; images 285 incl. 2 ico; check-ignore
+node_modules/build/frontend/dist) and manifest command IDs
+(code0.reindexRepository / code0.indexStatus, Files-view context menu).
+Index/graph tool fields are tool-reported and honest about limits: no
+per-folder fileCount breakdown exists (NOT FOUND), graph-filtered areas
+(205 tracked files) proven only for graph, binary/markdown exclusions
+labelled GUESS, 365-file gap verdict **NO — unexplained** (arithmetic
+checked: 1500−1135=365; 365−205=160). Uncommitted work invisible to
+index answers; no dirty-tree warning field; lastEditorCheckAt drift
+observed. **TC-034 → Pass.** Observation filed **UI-IMP-004** (Low/P2):
+index scope + staleness not observable; mitigated by checking
+indexedCommit == git HEAD (applied throughout this audit). Record:
+`03-testing/manual/dependency_analysis/stale_index_execution03.md`.
+Phase 07 complete (TC-030..034 Pass except none Blocked) — branch merges to main.
