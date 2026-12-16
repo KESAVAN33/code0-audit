@@ -66,3 +66,15 @@ audit writes only inside `code0-audit/`.
 Phase 03 executed: 2 Pass, 1 Fail (usability), 2 Blocked (manual UI).
 Cumulative workbook: Pass 5 · Fail 2 · Blocked 6 · Not Executed 37.
 Ready for Phase 04 (Repository understanding) on instruction.
+
+## Addendum — TC-011 closed with manual UI evidence (2026-12-16, post-Phase-15)
+Tester provided Graph (all-repos 218 nodes/508 edges; Kesavan repo
+112/259) and Functions (frontend feature trace) screenshots in chat.
+Tester then captured both views officially with
+`capture_screenshot.py` (VS Code front, user present):
+`06-evidence/screenshots/passed/TC-011_functions_http_api_handlers_20261216_122933.png`
+(EV-20261216_122933-TC-011) and `TC-011_graph_modules_kesavan_20261216_122958.png`
+(EV-20261216_122958-TC-011), validator PASS. **TC-011 → Pass**
+(Graph/Functions reachable + opening effects now directly evidenced).
+UI-IMP-003 remains Open (palette-dependent/hideable tools). Cumulative
+workbook after close-out: Pass 42 · Fail 3 · Blocked 5.

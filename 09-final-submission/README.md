@@ -14,20 +14,20 @@ phase 00–15, merged phase-wise; this pack is on `phase/15-final-submission` �
 | `Environment_Report.pdf` | Verified environment + repository baseline (generated from `01-environment/`) |
 | `Regression_Report.pdf` | Phase 13 regression record (REG-001…010) |
 | `Code0_Usage_Reflection.pdf` | 5 verified Code0 usage examples (generated from `04-ai-evaluation/usage_reflection.md`) |
-| `Test_Cases.xlsx` | Master workbook copy: 50 cases — **Pass 41 · Fail 3 · Blocked 6 · Not Executed 0** (hash-identical to `02-test-design/test_cases.xlsx`; import into Google Sheets if preferred) |
+| `Test_Cases.xlsx` | Master workbook copy: 50 cases — **Pass 42 · Fail 3 · Blocked 5 · Not Executed 0** (hash-identical to `02-test-design/test_cases.xlsx`; import into Google Sheets if preferred) |
 | `Scenario_Coverage.xlsx` | Coverage matrix copy: 19 requirements with executed counts reconciled to the workbook |
 | `Defect_Reports/` | BUG-001 (Confirmed, intermittent, Medium/P2) + UI-IMP-001…004 (Usability, Low/P2) — individual reports |
 | `Evidence/` | `evidence_index.csv` (SHA-256 registered), `EVIDENCE_POLICY.md`, latest `repository_verification_*.md` log, and the 2 genuine Phase 00 screenshots (hash-identical copies) |
 
 ## Headline results
-- **41 Pass** — installation/config, core understanding, file/function,
+- **42 Pass** — installation/config, core understanding, file/function,
   cross-file, dependency/Git/Graph, accuracy, reliability repeats,
   error handling/recovery all evidenced with raw responses + source verification.
 - **3 Fail** — TC-008 (sign-in flow undocumented → UI-IMP-001),
   TC-013 (no first-run guidance → UI-IMP-002), TC-016 (BUG-001 cypress miss).
-- **6 Blocked** — TC-003, TC-004, TC-006, TC-007, TC-011, TC-012: manual
+- **5 Blocked** — TC-003, TC-004, TC-006, TC-007, TC-012: manual
   Code0-UI screenshot evidence pending (listed below). They are **not**
-  marked Pass; underlying claims were verified by other evidence where noted.
+  marked Pass; underlying claims were verified by other evidence where noted. (TC-011 closed post-Phase-15 with Graph/Functions UI screenshots registered in `Evidence/`.)
 - **Defects:** 1 confirmed (BUG-001, intermittent 3-correct/1-incorrect
   across 4 runs, still Open — no vendor fix in 2.3.2) + 4 usability improvements.
   Juice Shop vulnerabilities were never reported as Code0 defects, and
@@ -51,8 +51,7 @@ Blocked: `phase1-01-terminal-versions.png`, `phase1-02-extensions-code0.png`,
 `phase2-04-signout-rel-login-path.png`, `phase3-01-activitybar-views.png`,
 `phase3-02-settings-switches.png`, `phase3-03-files-add-repository.png`,
 `phase3-04-editor-title-chat-button.png`, `phase3-05-command-palette-codezero.png`,
-plus per-phase CodeZero response screenshots (Phases 04–12) and a Graph-view
-opening screenshot. Drop PNGs into `~/Desktop/k/` and ask for registration —
+plus per-phase CodeZero response screenshots (Phases 04–12). (Graph + Functions opening screenshots were captured 2026-12-16 and registered — TC-011 closed.) Drop PNGs into `~/Desktop/k/` and ask for registration —
 each will be copied unmodified into `06-evidence/`, hashed, indexed, and validated.
 
 ## Submission mapping (task §Submission)

@@ -15,7 +15,7 @@ during this assessment — defects are reported with evidence.
 
 ## Status
 **Final (Phase 15 complete).** Phases 00–15 executed phase-by-phase, each on its own branch merged to `main` (see `TEST_PROGRESS.md`).
-50 test cases: **Pass 41 · Fail 3 · Blocked 6** (Blocked = manual UI screenshot evidence pending, disclosed in `09-final-submission/README.md`).
+50 test cases: **Pass 42 · Fail 3 · Blocked 5** (Blocked = manual UI screenshot evidence pending, disclosed in `09-final-submission/README.md`).
 Defects: BUG-001 (Confirmed, intermittent, Medium/P2, Open) + UI-IMP-001…004 (Usability, Low/P2).
 Phase reports: `08-phase-reports/phase_00_report.md` … `phase_15_report.md`. Final pack: `09-final-submission/`.
 
