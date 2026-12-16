@@ -12,7 +12,7 @@ counted toward the 50 functional cases.
 | 01 Installation & environment verification (4) | **Executed** — TC-001 Pass, TC-002 Pass, TC-003 Blocked (UI screenshot pending), TC-004 Blocked (manual UI in Phase 02) | `08-phase-reports/phase_01_report.md`; raw+prompt registered as evidence; branch `phase/01-installation-environment` merged to `main` |
 | 02 Onboarding, authentication & configuration (4) | **Executed** — TC-005 Pass, TC-006 Blocked, TC-007 Blocked, TC-008 Fail (UI-IMP-001 filed) | `08-phase-reports/phase_02_report.md`; branch `phase/02-onboarding-authentication` |
 | 03 Product exploration & usability (5) | **Executed** — TC-009 Pass, TC-010 Pass, TC-011 Blocked, TC-012 Blocked, TC-013 Fail (UI-IMP-002/003 filed) | `08-phase-reports/phase_03_report.md`; branch `phase/03-product-exploration` |
-| 04 Repository understanding (5) | Not started | Preliminary pre-framework responses exist in `04-ai-evaluation/raw_responses/` — not counted until re-verified as formal cases |
+| 04 Repository understanding (5) | **Executed** — TC-014 Pass, TC-015 Pass, TC-016 Fail (BUG-001 filed), TC-017 Pass, TC-018 Pass | `08-phase-reports/phase_04_report.md`; branch `phase/04-repository-understanding` |
 | 05 File & function investigation (6) | Not started | |
 | 06 Cross-file & module investigation (5) | Not started | |
 | 07 Dependency / Git Tree / Graph (5) | Not started | |
