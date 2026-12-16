@@ -32,4 +32,13 @@
 4. Optional completeness step: capture the pending manual screenshots listed in the pack README, drop PNGs in `~/Desktop/k/`, and ask for registration — then TC-003/004/006/007/011/012 can be re-judged with UI evidence (currently Blocked, honestly).
 
 ## Completion
-All 16 phases (00–15) complete. Final counts: **Pass 41 · Fail 3 · Blocked 6 · Not Executed 0**; defects: **1 confirmed (intermittent) + 4 usability improvements**. Assessment tested **Code0 only**; Juice Shop was the fixture. No Code0/Juice Shop fixes were made.
+All 16 phases (00–15) complete. Final counts at Phase 15: **Pass 41 · Fail 3 · Blocked 6 · Not Executed 0**; defects: **1 confirmed (intermittent) + 4 usability improvements**. Assessment tested **Code0 only**; Juice Shop was the fixture. No Code0/Juice Shop fixes were made.
+
+## Addendum — post-submission UI evidence close-out (2026-12-16)
+Tester Graph + Functions screenshots led to official captures
+(EV-20261216_122933-TC-011, EV-20261216_122958-TC-011) and **TC-011 → Pass**.
+Updated counts: **Pass 42 · Fail 3 · Blocked 5 · Not Executed 0**.
+Pack workbooks/PDFs/evidence copies refreshed on branch
+`manual-evidence/tc-011-graph-functions` (merged to main); remaining
+Blocked cases (TC-003/004/006/007/012) still await their manual UI
+screenshots as listed in the pack README.

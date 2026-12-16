@@ -113,14 +113,16 @@ defects. No Code0 or Juice Shop source was modified; defects are
 reported, not fixed.
 
 ## Result (50 planned functional cases, all executed/recorded)
-- **Pass: 41** · **Fail: 3** · **Blocked: 6** · Not Executed: 0
+- **Pass: 42** · **Fail: 3** · **Blocked: 5** · Not Executed: 0
 - Failures are verified Code0 findings, not environment failures:
   TC-008 (sign-in flow undocumented), TC-013 (no first-run guidance),
   TC-016 (BUG-001 cypress-location miss in the Phase 04 run).
-- Blocked six (TC-003, TC-004, TC-006, TC-007, TC-011, TC-012) await
-  manual Code0-UI screenshots (profile/settings/graph views); their
+- Blocked five (TC-003, TC-004, TC-006, TC-007, TC-012) await
+  manual Code0-UI screenshots (profile/settings views); their
   underlying claims were verified by other evidence where noted and
   the limitation is disclosed, never marked Pass without evidence.
+  (TC-011 Graph/Functions was closed 2026-12-16 with registered
+  UI screenshots — see Evidence/.)
 
 ## Defects filed (05-defects/, defect_tracker.xlsx)
 - **BUG-001 (Confirmed, Medium/P2, intermittent):** Phase 04 repository
