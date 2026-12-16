@@ -1,0 +1,40 @@
+# Test Progress
+
+Audit root: `/home/ramji/Desktop/frigg-testing/code0-audit/`
+(Juice Shop clone alongside at `../juice-shop`). One branch per phase,
+merged to `main` after each phase report. Real commit dates only.
+Setup checks (SETUP-001..010) are infrastructure checks and are **not**
+counted toward the 50 functional cases.
+
+| Phase | Status | Notes / evidence |
+|---|---|---|
+| 00 Framework initialization & evidence setup | **Done** | Structure, env baseline, screenshot system, evidence index/validation, workbooks (50 planned, 0 executed), defect infra, automation feasibility — `08-phase-reports/phase_00_report.md` incl. §22 verification addendum. Branch `phase/00-framework-initialization` merged to `main`; remote https://github.com/KESAVAN33/code0-audit |
+| 01 Installation & environment verification (4) | Not started | Do not begin without explicit instruction |
+| 02 Onboarding, authentication & configuration (4) | Not started | Manual: confirm Code0 sign-in in UI + Profile screenshot |
+| 03 Product exploration & usability (5) | Not started | |
+| 04 Repository understanding (5) | Not started | Preliminary pre-framework responses exist in `04-ai-evaluation/raw_responses/` — not counted until re-verified as formal cases |
+| 05 File & function investigation (6) | Not started | |
+| 06 Cross-file & module investigation (5) | Not started | |
+| 07 Dependency / Git Tree / Graph (5) | Not started | |
+| 08 AI accuracy & independent verification (5) | Not started | |
+| 09 Reliability & repeated/follow-up (5) | Not started | |
+| 10 Error handling & recovery (6) | Not started | Vör-related cases expected Blocked on this account (record, don't force) |
+| 11 Automation feasibility & execution | Not started | Existing cases only; Electron/webview automation unproven |
+| 12 Defect reproduction & classification | Not started | As discovered |
+| 13 Retesting & regression | Not started | Conditional on fixes/environment changes |
+| 14 AI usage reflection & coverage | Not started | 5 verified examples required |
+| 15 Final submission & QA validation | Not started | |
+
+## Manual actions remaining (before/during Phase 01)
+1. Confirm Code0 sign-in in the UI; capture Settings→Profile screenshot
+   (redact secrets-bytes if any) → `06-evidence/screenshots/onboarding/03-code0-signed-in-profile.png`.
+2. Record the actual AI provider + model shown in Code0 for every
+   executed case (workbook columns) — OS tools cannot verify this.
+3. Capture installation evidence screenshots (Extensions panel etc.)
+   → `06-evidence/screenshots/installation/`.
+
+## Environment-change log (regression input)
+- 2026-12-16: Juice Shop clone pushed to `KESAVAN33/juice-shop-for-FRIGGA-CLOUD` as `main` (top commit `5ffd89342`); upstream origin removed at tester instruction.
+- 2026-12-16: Code0 credentials cleared from VS Code SecretStorage at tester request; tester re-login followed (repo tools responded in Phase 01 preliminary run). Identity still requires UI screenshot confirmation.
+- 2026-12-16: VS Code setting `code0.providerPaths.cursor` → local ACP shim for OpenCode (experimental extra provider path; primary provider under test recorded per case). Regression must re-check the primary provider path after any change here.
+- 2026-12-16 (Phase 00 verification): pre-existing untracked `audit-analysis/` inside Juice Shop migrated into this repo and removed from the Juice Shop tree; Juice Shop baseline re-collected clean. Framework-only fixes (workbook column shift, validator, screenshot deprecation) regression-checked by full pipeline re-run PASS.

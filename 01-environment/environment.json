@@ -1,0 +1,37 @@
+{
+  "collected_at": "2026-12-16T10:02:27.380783+05:30",
+  "timezone": "Time zone: Asia/Kolkata (IST, +0530)",
+  "os": {
+    "pretty_name": "Ubuntu 24.04.3 LTS",
+    "name": "Ubuntu",
+    "uname": "Linux Rmz 6.8.0-142-generic #142-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep  2 14:24:27 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
+    "architecture": "x86_64",
+    "windows_edition": "Not Applicable - host is Linux (verified)",
+    "os_build": "Unverified (Linux host; assignment stated Windows - mismatch recorded)"
+  },
+  "cpu": "Model name:                              12th Gen Intel(R) Core(TM) i5-12450H",
+  "ram": "Mem:            15Gi       9.6Gi       1.4Gi       841Mi       5.5Gi       5.7Gi",
+  "screen_resolution": "dimensions:    1920x1080 pixels (499x280 millimeters)",
+  "vscode": "1.150.0\nc1c08d4bc39acf595a956a93846b9cd257d466af\nx64",
+  "code0_extension": "frigga.code0@2.3.2",
+  "git": "git version 2.43.0",
+  "python": "Python 3.12.3",
+  "python_cmd": "",
+  "node": "v22.19.0",
+  "npm": "10.9.3",
+  "ai_provider_observable": "Unverified via OS tools (session-injected: OpenCode/Cursor-slot shim - see phase_00_report)",
+  "ai_model_observable": "Unverified via OS tools",
+  "reasoning_effort": "UNKNOWN (not directly observable)",
+  "code0_auth_status": "Requires Manual Confirmation (no profile identity returned by tools in this shell; see phase_00_report)",
+  "repository": {
+    "path": "/home/ramji/Desktop/juice-shop",
+    "exists": true,
+    "is_git_repo": "true",
+    "head": "5ffd89342491e382e21826b0cf51be55cdeabaeb",
+    "branch": "main",
+    "last_commit": "5ffd89342491e382e21826b0cf51be55cdeabaeb 2026-12-16 09:37:38 +0530 first commit",
+    "remote": "origin\thttps://github.com/KESAVAN33/juice-shop-for-FRIGGA-CLOUD.git (fetch)\norigin\thttps://github.com/KESAVAN33/juice-shop-for-FRIGGA-CLOUD.git (push)",
+    "status_short": "(clean)",
+    "complete_clone_evidence": "package.json+server.ts+frontend/src present"
+  }
+}
