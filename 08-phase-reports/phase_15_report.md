@@ -42,3 +42,15 @@ Pack workbooks/PDFs/evidence copies refreshed on branch
 `manual-evidence/tc-011-graph-functions` (merged to main); remaining
 Blocked cases (TC-003/004/006/007/012) still await their manual UI
 screenshots as listed in the pack README.
+
+## Final addendum — remaining manual evidence captured (2026-12-16)
+Tester opened CodeZero Settings (expanded) and VS Code Settings
+(`@ext:frigga.code0`, 11 settings). Captures registered:
+`TC-012_codezero_settings_profile_20261216_133235.png` (EV-20261216_133235-TC-012)
++ `TC-004_vscode_settings_code0_11_20261216_123546.png` (EV-20261216_123546-TC-004).
+Closed: TC-003, TC-004, TC-006, TC-007, TC-012 → **Pass** (signed-in Profile
+visible; Settings/Profile reachable; switches labelled with observed states;
+no credentials exposed). **FINAL: Pass 47 · Fail 3 · Blocked 0 · Not Executed 0**
+(50 cases; defects: 1 confirmed intermittent BUG-001 + 4 usability UI-IMP-001…004;
+evidence validator PASS, repo integrity DIFFS: none; pack copies refreshed and
+pushed on branch `manual-evidence/settings-profile-closeout` → main).
