@@ -55,7 +55,7 @@ func CreateApp() *fiber.App {
 		if os.Getenv("ENVIRONMENT") == "production" {
 			allowedOrigins = "https://www.luxorholidayhomestays.com,https://luxorholidayhomestays.com"
 		} else {
-			allowedOrigins = "https://www.luxorholidayhomestays.com,https://luxorholidayhomestays.com,http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174,http://localhost:3000,http://127.0.0.1:3000,http://localhost:9000,http://127.0.0.1:9000"
+			allowedOrigins = "https://www.luxorholidayhomestays.com,https://luxorholidayhomestays.com,http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174,http://localhost:4174,http://127.0.0.1:4174,http://localhost:3000,http://127.0.0.1:3000,http://localhost:9000,http://127.0.0.1:9000"
 		}
 	}
 

@@ -41,10 +41,8 @@ export default defineConfig({
   },
   server: {
     port: 5174,
+    host: true,
     open: true,
-    headers: {
-      "Cache-Control": "public, max-age=31536000, immutable",
-    },
     proxy: {
       '/api': {
         target: 'http://localhost:9000',
