@@ -5,7 +5,7 @@ import argparse, json, pathlib, subprocess, datetime, sys
 def run(repo,*args):
     r=subprocess.run(["git","-C",str(repo),*args],capture_output=True,text=True,timeout=20); return (r.stdout or "").strip()
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--repo",default="/home/ramji/Desktop/juice-shop"); ap.add_argument("--audit",default=str(pathlib.Path(__file__).resolve().parent.parent)); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument("--repo",default="/home/ramji/Desktop/frigg-testing/juice-shop"); ap.add_argument("--audit",default=str(pathlib.Path(__file__).resolve().parent.parent)); a=ap.parse_args()
     audit=pathlib.Path(a.audit); base={}
     bj=audit/"01-environment/environment.json"
     if bj.exists():

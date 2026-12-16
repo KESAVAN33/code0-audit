@@ -7,7 +7,7 @@ during Phase 0.
 
 | Item | Verified value |
 |---|---|
-| Local path | `/home/ramji/Desktop/juice-shop` (also linked as `frigg-testing/juice-shop` symlink) |
+| Local path | `/home/ramji/Desktop/frigg-testing/juice-shop` (moved 2026-12-16 from `~/Desktop/juice-shop`; same repo/commit, symlink replaced by the real folder) |
 | Exists / complete clone | Yes — `package.json`, `server.ts`, `frontend/src` present; cloned with `git clone https://github.com/juice-shop/juice-shop.git` |
 | Is Git repo | true |
 | Branch | `main` |

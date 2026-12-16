@@ -9,7 +9,7 @@ counted toward the 50 functional cases.
 | Phase | Status | Notes / evidence |
 |---|---|---|
 | 00 Framework initialization & evidence setup | **Done** | Structure, env baseline, screenshot system, evidence index/validation, workbooks (50 planned, 0 executed), defect infra, automation feasibility — `08-phase-reports/phase_00_report.md` incl. §22 verification addendum. Branch `phase/00-framework-initialization` merged to `main`; remote https://github.com/KESAVAN33/code0-audit |
-| 01 Installation & environment verification (4) | Not started | Do not begin without explicit instruction |
+| 01 Installation & environment verification (4) | **Executed** — TC-001 Pass, TC-002 Pass, TC-003 Blocked (UI screenshot pending), TC-004 Blocked (manual UI in Phase 02) | `08-phase-reports/phase_01_report.md`; raw+prompt registered as evidence; branch `phase/01-installation-environment` merged to `main` |
 | 02 Onboarding, authentication & configuration (4) | Not started | Manual: confirm Code0 sign-in in UI + Profile screenshot |
 | 03 Product exploration & usability (5) | Not started | |
 | 04 Repository understanding (5) | Not started | Preliminary pre-framework responses exist in `04-ai-evaluation/raw_responses/` — not counted until re-verified as formal cases |

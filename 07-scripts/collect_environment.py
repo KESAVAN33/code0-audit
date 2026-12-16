@@ -9,7 +9,7 @@ def run(cmd):
     except Exception as e:
         return f"Unverified ({type(e).__name__})"
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--audit", default=str(pathlib.Path(__file__).resolve().parent.parent)); ap.add_argument("--repo", default="/home/ramji/Desktop/juice-shop")
+    ap = argparse.ArgumentParser(); ap.add_argument("--audit", default=str(pathlib.Path(__file__).resolve().parent.parent)); ap.add_argument("--repo", default="/home/ramji/Desktop/frigg-testing/juice-shop")
     a = ap.parse_args(); audit = pathlib.Path(a.audit); repo = pathlib.Path(a.repo)
     osrel = {}
     try:
