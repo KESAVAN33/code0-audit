@@ -19,3 +19,18 @@ Evidence: raw prompt/response registered (EV-…PH07A…); tester screenshot in 
 ## Pending executions
 - 02: Git history query (models/product.ts recent commits) + Graph-view associations vs relations.ts A–C comparison → TC-032, TC-033 (+ BUG-001 cypress-location repeat as consistency check).
 - 03: Stale-index probe (uncommitted-change visibility, indexed-file scope 1135 vs tracked 1500) → TC-034.
+
+## Addendum — Execution 02 executed (2026-12-16, same chat, 38s)
+Git history 10/10 lines verbatim vs tester re-run (**TC-032 Pass**).
+Graph tool data (24 nodes/45 import edges, models scope): Product import
+edges (basket/index/relations→product, product→basketitem) consistent
+with source imports; associations A/B/C correctly reported MISSING in
+association form (graph carries no type/through/alias/FK fields) —
+verdict NO-match with accurate MISSING/EXTRA/REVERSED flags
+(**TC-033 Pass** on import-matching + honest association absence;
+view rendering itself pending manual screenshot).
+BUG-001 retest **correct this run** (test/cypress/e2e, 30 specs,
+cypress.config.ts:17) — intermittency confirmed; BUG-001 stays Open,
+tracker Retest Status updated. Record:
+`03-testing/manual/dependency_analysis/git_graph_execution02.md`.
+Execution 03 (stale-index, TC-034) pending — branch stays open.
