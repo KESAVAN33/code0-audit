@@ -21,7 +21,7 @@ counted toward the 50 functional cases.
 | 10 Error handling & recovery (6) | **Executed** — TC-045/046/047/048/049/050 all Pass | `08-phase-reports/phase_10_report.md` (+part-2 addendum); branch `phase/10-error-handling-recovery` merged |
 | 11 Automation feasibility & execution | **Done** — no public automation API found (verified); manual UI execution with scripted evidence is the method; no new case IDs/status changes | `08-phase-reports/phase_11_report.md` + feasibility addendum; branch `phase/11-automation-feasibility` merged |
 | 12 Defect reproduction & classification | **Done** — BUG-001 (Confirmed, intermittent Medium/P2, Open) + UI-IMP-001..004 consolidated; BUG-001 final retest CORRECT (attempt 4) | `08-phase-reports/phase_12_report.md`; branch `phase/12-defects-classification` merged |
-| 13 Retesting & regression | Not started | Conditional on fixes/environment changes |
+| 13 Retesting & regression | **Done** — REG-001..008/010 Pass, REG-009 Not Executed (no vendor change); BUG-001 stays Open intermittent | `03-testing/regression/regression_report.md`; branch `phase/13-retesting-regression` merged |
 | 14 AI usage reflection & coverage | Not started | 5 verified examples required |
 | 15 Final submission & QA validation | Not started | |
 
