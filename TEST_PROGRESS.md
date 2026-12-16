@@ -23,7 +23,7 @@ counted toward the 50 functional cases.
 | 12 Defect reproduction & classification | **Done** — BUG-001 (Confirmed, intermittent Medium/P2, Open) + UI-IMP-001..004 consolidated; BUG-001 final retest CORRECT (attempt 4) | `08-phase-reports/phase_12_report.md`; branch `phase/12-defects-classification` merged |
 | 13 Retesting & regression | **Done** — REG-001..008/010 Pass, REG-009 Not Executed (no vendor change); BUG-001 stays Open intermittent | `03-testing/regression/regression_report.md`; branch `phase/13-retesting-regression` merged |
 | 14 AI usage reflection & coverage | **Done** — 5 verified examples + accuracy/consistency/performance analyses + coverage refreshed | `08-phase-reports/phase_14_report.md`; branch `phase/14-reflection-coverage` merged |
-| 15 Final submission & QA validation | Not started | |
+| 15 Final submission & QA validation | **Done** — pack assembled (4 PDFs, 2 workbooks, 5 defect reports, Evidence copies hash-identical); validators PASS | `09-final-submission/README.md`; branch `phase/15-final-submission` merged |
 
 ## Manual actions remaining (before/during Phase 01)
 1. Confirm Code0 sign-in in the UI; capture Settings→Profile screenshot

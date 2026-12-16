@@ -14,14 +14,10 @@ during this assessment — defects are reported with evidence.
 - This audit repo GitHub remote: https://github.com/KESAVAN33/code0-audit
 
 ## Status
-Phase 00 (QA framework initialization + evidence capture setup) is
-complete and verified — see `08-phase-reports/phase_00_report.md`.
-**No Code0 functional test cases have been executed yet** (50 planned,
-all `Not Executed`). Phase 01 starts only on explicit instruction.
-Preliminary pre-framework exploration artifacts (2026-12-16, before
-Phase 0) are preserved under `04-ai-evaluation/` and
-`08-phase-reports/preliminary_phase_01_report.md` and are **not**
-counted as executed functional tests until re-verified per phase.
+**Final (Phase 15 complete).** Phases 00–15 executed phase-by-phase, each on its own branch merged to `main` (see `TEST_PROGRESS.md`).
+50 test cases: **Pass 41 · Fail 3 · Blocked 6** (Blocked = manual UI screenshot evidence pending, disclosed in `09-final-submission/README.md`).
+Defects: BUG-001 (Confirmed, intermittent, Medium/P2, Open) + UI-IMP-001…004 (Usability, Low/P2).
+Phase reports: `08-phase-reports/phase_00_report.md` … `phase_15_report.md`. Final pack: `09-final-submission/`.
 
 ## Layout
 | Folder | Purpose |
