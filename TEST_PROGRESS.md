@@ -14,7 +14,7 @@ counted toward the 50 functional cases.
 | 03 Product exploration & usability (5) | **Executed** — TC-009 Pass, TC-010 Pass, TC-011 Blocked, TC-012 Blocked, TC-013 Fail (UI-IMP-002/003 filed) | `08-phase-reports/phase_03_report.md`; branch `phase/03-product-exploration` |
 | 04 Repository understanding (5) | **Executed** — TC-014 Pass, TC-015 Pass, TC-016 Fail (BUG-001 filed), TC-017 Pass, TC-018 Pass | `08-phase-reports/phase_04_report.md`; branch `phase/04-repository-understanding` |
 | 05 File & function investigation (6) | **Executed (parts 1+2+3)** — TC-019..023 Pass; TC-024 Blocked (formal follow-up in Phase 09) | `08-phase-reports/phase_05_report.md` + addendum; branch `phase/05-file-function-investigation` synced with main |
-| 06 Cross-file & module investigation (5) | Not started | |
+| 06 Cross-file & module investigation (5) | **Executed** — TC-025..029 Pass (login + search traces) | `08-phase-reports/phase_06_report.md` (+exec02 addendum); branch `phase/06-cross-file-investigation` merged per strategy |
 | 07 Dependency / Git Tree / Graph (5) | Not started | |
 | 08 AI accuracy & independent verification (5) | Not started | |
 | 09 Reliability & repeated/follow-up (5) | Not started | |
