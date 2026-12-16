@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+# Evidence screenshots/recordings are tracked on purpose (submission evidence).
